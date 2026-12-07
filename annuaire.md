@@ -1,4 +1,4 @@
-\# Annuaire étudiant
+\# Guide pratique de l'étudiant
 
 
 
